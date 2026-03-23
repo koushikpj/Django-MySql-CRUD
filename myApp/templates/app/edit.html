@@ -1,0 +1,9 @@
+<body>
+<h1> Data inserted successfully </h1>
+<form action="{% url 'showpagee' %}" method="post">
+{% csrf_token %}
+<input type="submit" value="Click Here to view the table!"> 
+</form>
+
+
+</body>

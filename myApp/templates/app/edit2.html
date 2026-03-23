@@ -1,0 +1,28 @@
+<body> 
+    <center><h1> Update Form</h1></center>
+    <form action="" method="post">
+        <center>
+            {% csrf_token %}
+            <table> 
+                <tr>   
+                    <td>FirstName</td>
+                    <td><input type="text" name="fname" value="{{ key2.First_name }}"></td>  
+                </tr>
+                <tr>   
+                    <td>LastName</td>
+                    <td><input type="text" name="lname" value="{{ key2.Last_name }}"></td>    
+                </tr>
+                <tr>   
+                    <td>Email</td>
+                    <td><input type="email" name="email" value="{{ key2.Email }}"></td>    
+                </tr>
+                <tr>   
+                    <td>Contact</td>
+                    <td><input type="text" name="contact" value="{{ key2.Contact }}"></td>    
+                </tr> 
+            </table>
+            <br><br>
+            <input type="submit" value="Update">
+        </center>
+    </form>
+</body>

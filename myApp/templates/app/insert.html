@@ -1,0 +1,42 @@
+<body> 
+    <center><h1> Insert Form</h1></center>
+<form action="{% url 'insertt' %}" method="post"> <center>
+     {% csrf_token %} <!--csrf_token is used to send the data securly to the database-->
+    <table> 
+        <tr>   
+        <td>FirstName</td><td><input type="text" name="fname" id=""></td>    
+        </tr>
+        <tr>   
+        <td>LastName</td><td><input type="text" name="lname" id=""></td>    
+        </tr>
+        <tr>   
+        <td>Email</td><td><input type="email" name="email" id=""></td>    
+        </tr>
+        <tr>   
+        <td>Contact</td><td><input type="text" name="contact" id=""></td>    
+        </tr> 
+        
+    </table> <br><br>
+    <input type="submit" value="insert">
+
+
+
+
+
+
+
+
+</center>
+
+</form>
+    
+
+
+
+
+
+
+
+
+
+<body>    
